@@ -5,7 +5,7 @@ export default function dec1() {
     <>
       <Link to="/">← Volver</Link>
       <h1>hoy dec 1</h1>
-      <h3>título</h3>
+      <h3>amistades</h3>
       <p>texto</p>
 
 
