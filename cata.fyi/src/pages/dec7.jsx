@@ -16,6 +16,11 @@ export default function Pensamientos() {
         <h4>individual</h4>
         virtudes, habitos, trabajo, hobbies, carrera, gustos,
       </p>
+      <h3>porque si me opere no me siento tan feliz</h3>
+      <p>
+        es algo que he querido por anos y salio todo super bien asi que no se porque no me siento
+        tan contenta. me quitaron 2 libras de encima de las lolas 
+      </p>
     </>
   );
 }
