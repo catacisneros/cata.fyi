@@ -19,11 +19,13 @@ export default function Dec18() {
         con Chris y Melissa y serles super honesta que maybe im not the most qualified
         person for this job, y evaluar moverme dentro de la empresa a algo para lo 
         pueda ser mas util, o si no, decir eso en la renuncia. <br /> se que buscar
-        trabajo es un hassle
+        trabajo es un hassle, y que voy a tener que seguir perdida en assurant durante
+        ese tiempo, which is fine - ill try my best to learn as much as i can y aportar
+        lo  mejor de mi durante este tiempo 
       </p>
 
-      <h3>n</h3>
-      <p>texto</p>
+      <h3>no se si meterme en el ESPP (para comprar assurant stocks en descuento)</h3>
+      <p>?</p>
     </>
   );
 }
