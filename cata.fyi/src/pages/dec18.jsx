@@ -26,6 +26,29 @@ export default function Dec18() {
 
       <h3>no se si meterme en el ESPP (para comprar assurant stocks en descuento)</h3>
       <p>?</p>
+
+      <h3>odio que nadie me entiende</h3>
+      <p>no me gusta mi trabajo. me siento ESTUPIDA e INUTIL!!! no se NADA
+        no entiendo nada ni a nadie. no soy la persona adecuada para este 
+        trabajo, y mis amigas no me entienden, lo que hacen es decirme que ellas
+        igual y cambiar de tema. maybe soy muy pesada con este tema pero de verdad
+        no es posible que TODOS LOS DIAS me siento inutil y quiero irme. por eso 
+        seguro lo digo mucho en mi vida cotidiana, se lo dije a eilyn, a mi familia,
+        a mis amigas y obvio lo que hacen es cambiar de tema. se que es el dream
+        job de todo el mundo: good pay, super chill, pero se siente horrible
+        sentir que no haces nada productivo, y que cuando me explican los CUECs (por
+        ejemplo), es algo que aunque entiendo el trasfondo, se que no sabria pair
+        it up con los controles existentes ni aprobar la cosa. se supone que el 
+        equipo de SCS lo hace y nosotros lo tenemos que verificar y estoy SEGURA 
+        que SCS lo haria mil mejor que yo y conocen todo bastante mejor que yo.
+        <br /> im so confused with all of it, it makes me want to cry, and lowkey
+        stresses me out. Se que puedo considerarme ridicula o algo asi porque de 
+        verdad que mi trabajo es super chill, pero no me gusta ser inservible, ni 
+        no saber hacer un trabajo y que me aburra tanto :( y tampoco entender cuando 
+        me explican <br /> y NO, no me siento tonta ni mucho menos. Alreves, se que 
+        soy capaz. Creo que es la manera en la que la empresa y el equipo funcionan
+        <br /> la verdad no tengo ni la mas remota idea, pero no me gusta sentirme asi
+      </p>
     </>
   );
 }
